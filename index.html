@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Builder</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+</head>
+<body>
+    <div class="container my-5 d-flex gap-5">
+        <select class="form-control" id="typeSelector">
+            <option value = "0" selected disabled>Select a type</option>
+            <option value="text">Text</option>
+            <option value="email">Email</option>
+            <option value="number">Number</option>
+            <option value="password">Password</option>
+            <option value="radio">Radio</option>
+            <option value="select">Select</option>
+            <option value="checkbox">Checkbox</option>
+            <option value="textarea">Text Area</option>
+            <option value="button">Button</option>
+        </select>
+        <button id="nextButton" class="btn btn-primary" style="width: 150px;">Next</button>
+    </div>
+
+    <div class="my-5 container d-flex align-items-center justify-content-center"> 
+        <button type="submit" id="showbtn" class="btn btn-danger" style="width: 150px;">Show</button>
+    </div>
+
+<div class="container">
+    <div class="row-col-6 d-flex"> 
+            <!-- TEXT TYPE -->
+            <div id="text" class="container form-section mt-4">
+                <form id="text-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="text-type">type</label>
+                        <input type="text" class="form-control" id="text-type" name="type" value="text" placeholder="text" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="text-label">Label</label>
+                        <input type="text" class="form-control" id="text-label" name="label">
+                    </div>
+                    <div class="form-group">
+                        <label for="text-id">Id</label>
+                        <input type="text" class="form-control" id="text-id" name="id">
+                    </div>
+                    <div class="form-group">
+                        <label for="text-class">Class</label>
+                        <input type="text" class="form-control" id="text-class" name="class">
+                    </div>
+                    <div class="form-group">
+                        <label for="text-name">Name</label>
+                        <input type="text" class="form-control" id="text-name" name="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="text-value">Value</label>
+                        <input type="text" class="form-control" id="text-value" name="value">
+                    </div>
+                    <div class="form-group">
+                        <label for="text-placeholder">Placeholder</label>
+                        <input type="text" class="form-control" id="text-placeholder" name="placeholder">
+                    </div>
+                    <div class="form-group">
+                    <b>Required?</b>
+                            <input type="radio" id="text-yesrequired" name="required" value="true">
+                            <label for="text-yesrequired">YES</label>
+                            <input type="radio" id="text-notrequired" name="required" value="false" checked>
+                            <label for="text-notrequired">NO</label><br>
+                    </div>
+                    <div class="form-group">
+                    <b>Readonly?</b>
+                            <input type="radio" id="text-yesreadonly" name="readonly" value="true">
+                            <label for="text-yesreadonly">YES</label>
+                            <input type="radio" id="text-noreadonly" name="readonly" value="false" checked>
+                            <label for="text-noreadonly">NO</label><br>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="submit" id="text-submitbutton" class="btn btn-primary" style="width: 100px;">Submit</button> 
+                        <button type="reset" id="text-resetbutton" class="btn btn-danger" style="width: 100px;">Reset</button>
+                    </div>
+                </form>
+            </div>
+            <!-- Email TYPE-->
+            <div id="email" class="container form-section mt-4">
+                <form id="email-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="email-type">type</label>
+                        <input type="text" class="form-control" id="email-type" name="type" value="email" placeholder="email" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="email-label">Label</label>
+                        <input type="text" class="form-control" id="email-label" name="label">
+                    </div>
+                    <div class="form-group">
+                        <label for="email-id">Id</label>
+                        <input type="text" class="form-control" id="email-id" name="id">
+                    </div>
+                    <div class="form-group">
+                        <label for="email-class">Class</label>
+                        <input type="text" class="form-control" id="email-class" name="class">
+                    </div>
+                    <div class="form-group">
+                        <label for="email-name">Name</label>
+                        <input type="text" class="form-control" id="email-name" name="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email-value">Value</label>
+                        <input type="text" class="form-control" id="email-value" name="value">
+                    </div>
+                    <div class="form-group">
+                        <label for="email-placeholder">Placeholder</label>
+                        <input type="text" class="form-control" id="email-placeholder" name="placeholder">
+                    </div>
+                    <div class="form-group">
+                    <b>Required?</b>
+                            <input type="radio" id="email-yesrequired" name="required" value="true">
+                            <label for="email-yesrequired">YES</label>
+                            <input type="radio" id="email-notrequired" name="required" value="false" checked>
+                            <label for="email-notrequired">NO</label><br>
+                    </div>
+                    <div class="form-group">
+                    <b>Readonly?</b>
+                            <input type="radio" id="email-yesreadonly" name="readonly" value="true">
+                            <label for="email-yesreadonly">YES</label>
+                            <input type="radio" id="email-noreadonly" name="readonly" value="false" checked>
+                            <label for="email-noreadonly">NO</label><br>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="submit" id="email-submitbutton" class="btn btn-primary" style="width: 100px;">Submit</button> 
+                        <button type="reset" id="email-resetbutton" class="btn btn-danger" style="width: 100px;">Reset</button>
+                    </div>
+                </form>
+            </div>
+            <!-- Number TYPE-->
+            <div id="number" class="container form-section mt-4">
+                <form id="number-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="number-type">type</label>
+                        <input type="text" class="form-control" id="number-type" name="type" value="number" placeholder="number" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="number-label">Label</label>
+                        <input type="text" class="form-control" id="number-label" name="label">
+                    </div>
+                    <div class="form-group">
+                        <label for="number-id">Id</label>
+                        <input type="text" class="form-control" id="number-id" name="id">
+                    </div>
+                    <div class="form-group">
+                        <label for="number-class">Class</label>
+                        <input type="text" class="form-control" id="number-class" name="class">
+                    </div>
+                    <div class="form-group">
+                        <label for="number-name">Name</label>
+                        <input type="text" class="form-control" id="number-name" name="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="number-placeholder">Placeholder</label>
+                        <input type="text" class="form-control" id="number-placeholder" name="placeholder">
+                    </div>
+                    <div class="form-group">
+                    <b>Required?</b>
+                            <input type="radio" id="number-yesrequired" name="required" value="true">
+                            <label for="number-yesrequired">YES</label>
+                            <input type="radio" id="number-notrequired" name="required" value="false" checked>
+                            <label for="number-notrequired">NO</label><br>
+                    </div>
+                    <div class="form-group">
+                    <b>Readonly?</b>
+                            <input type="radio" id="number-yesreadonly" name="readonly" value="true">
+                            <label for="number-yesreadonly">YES</label>
+                            <input type="radio" id="number-noreadonly" name="readonly" value="false" checked>
+                            <label for="number-noreadonly">NO</label><br>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="submit" id="number-submitbutton" class="btn btn-primary" style="width: 100px;">Submit</button> 
+                        <button type="reset" id="number-resetbutton" class="btn btn-danger" style="width: 100px;">Reset</button>
+                    </div>
+                </form>
+            </div>
+            <!-- Password TYPE-->
+            <div id="password" class="container form-section mt-4">
+                <form id="password-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="password-type">type</label>
+                        <input type="text" class="form-control" id="password-type" name="type" value="password" placeholder="Password" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="password-label">Label</label>
+                        <input type="text" class="form-control" id="password-label" name="label">
+                    </div>
+                    <div class="form-group">
+                        <label for="password-id">Id</label>
+                        <input type="text" class="form-control" id="password-id" name="id">
+                    </div>
+                    <div class="form-group">
+                        <label for="password-class">Class</label>
+                        <input type="text" class="form-control" id="password-class" name="class">
+                    </div>
+                    <div class="form-group">
+                        <label for="password-name">Name</label>
+                        <input type="text" class="form-control" id="password-name" name="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="password-placeholder">Placeholder</label>
+                        <input type="text" class="form-control" id="password-placeholder" name="placeholder">
+                    </div>
+                    <div class="form-group">
+                    <b>Required?</b>
+                            <input type="radio" id="password-yesrequired" name="required" value="true">
+                            <label for="password-yesrequired">YES</label>
+                            <input type="radio" id="password-notrequired" name="required" value="false" checked>
+                            <label for="password-notrequired">NO</label><br>
+                    </div>
+                    <div class="form-group">
+                    <b>Readonly?</b>
+                            <input type="radio" id="password-yesreadonly" name="readonly" value="true">
+                            <label for="password-yesreadonly">YES</label>
+                            <input type="radio" id="password-noreadonly" name="readonly" value="false" checked>
+                            <label for="password-noreadonly">NO</label><br>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="submit" id="password-submitbutton" class="btn btn-primary" style="width: 100px;">Submit</button> 
+                        <button type="reset" id="password-resetbutton" class="btn btn-danger" style="width: 100px;">Reset</button>
+                    </div>
+                </form>
+            </div>
+            <!-- Radio Type -->
+            <div id="radio" class="container form-section mt-4">
+                <form id="radio-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="radio-type">type</label>
+                        <input type="text" class="form-control" id="radio-type" name="type" value="radio" placeholder="radio" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="radio-label">Label</label>
+                        <input type="text" class="form-control" id="radio-label" name="label">
+                    </div>
+                    <div class="form-group">
+                        <label for="radio-id">Id</label>
+                        <input type="text" class="form-control" id="radio-id" name="id">
+                    </div>
+                    <div class="form-group">
+                        <label for="radio-class">Class</label>
+                        <input type="text" class="form-control" id="radio-class" name="class">
+                    </div>
+                    <div class="form-group">
+                        <label for="radio-name">Name</label>
+                        <input type="text" class="form-control" id="radio-name" name="name">
+                    </div>
+                    <div class="form-group gap-2">
+                        <label for="radio-options">Options</label>
+                        <input type="text" class="form-control mb-3" id="radio-value1" name="values" placeholder="option 1"> 
+                        <input type="text" class="form-control mb-3" id="radio-value2" name="values" placeholder="option 2">
+                        <button type="button" id="radio-addbutton" class="btn btn-secondary addOptionbutton" style="width: 100px;">Add options</button>
+                    </div>
+                    <div class="form-group">
+                    <b>Required?</b>
+                            <input type="radio" id="radio-yesrequired" name="required" value="true">
+                            <label for="radio-yesrequired">YES</label>
+                            <input type="radio" id="radio-notrequired" name="required" value="false" checked>
+                            <label for="radio-notrequired">NO</label><br>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="submit" id="radio-submitbutton" class="btn btn-primary" style="width: 100px;">Submit</button> 
+                        <button type="reset" id="radio-resetbutton" class="btn btn-danger" style="width: 100px;">Reset</button>
+                    </div>
+                </form>
+            </div>
+            <!-- select -->
+            <div id="select" class="container form-section mt-4">
+                <form id="select-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="select-type">type</label>
+                        <input type="text" class="form-control" id="select-type" name="type" value="select" placeholder="select" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="select-label">Label</label>
+                        <input type="text" class="form-control" id="select-label" name="label">
+                    </div>
+                    <div class="form-group">
+                        <label for="select-id">Id</label>
+                        <input type="text" class="form-control" id="select-id" name="id">
+                    </div>
+                    <div class="form-group">
+                        <label for="select-class">Class</label>
+                        <input type="text" class="form-control" id="select-class" name="class">
+                    </div>
+                    <div class="form-group">
+                        <label for="select-name">Name</label>
+                        <input type="text" class="form-control" id="select-name" name="name">
+                    </div>
+                    <div class="form-group">
+                    <div class="form-group gap-2">
+                        <label for="select-options">Options</label>
+                        <input type="text" class="form-control mb-3" id="select-value1" name="values" placeholder="option 1">
+                        <input type="text" class="form-control mb-3" id="select-value2" name="values" placeholder="option 2">
+                        <button type="button" id="select-addbutton" class="btn btn-secondary addOptionbutton" style="width: 100px;">Add options</button>
+                    </div>
+                    </div>
+                    <div class="form-group">
+                    <b>Required?</b>
+                            <input type="radio" id="select-yesrequired" name="required" value="true">
+                            <label for="select-yesrequired">YES</label>
+                            <input type="radio" id="select-notrequired" name="required" value="false" checked>
+                            <label for="select-notrequired">NO</label><br>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="submit" id="select-submitbutton" class="btn btn-primary" style="width: 100px;">Submit</button> 
+                        <button type="reset" id="select-resetbutton" class="btn btn-danger" style="width: 100px;">Reset</button>
+                    </div>
+                </form>
+            </div>
+            <!-- checkbox -->
+            <div id="checkbox" class="container form-section mt-4">
+                <form id="checkbox-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="checkbox-type">type</label>
+                        <input type="text" class="form-control" id="checkbox-type" name="type" value="checkbox" placeholder="checkbox" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkbox-label">Label</label>
+                        <input type="text" class="form-control" id="checkbox-label" name="label">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkbox-id">Id</label>
+                        <input type="text" class="form-control" id="checkbox-id" name="id">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkbox-class">Class</label>
+                        <input type="text" class="form-control" id="checkbox-class" name="class">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkbox-name">Name</label>
+                        <input type="text" class="form-control" id="checkbox-name" name="name">
+                    </div>
+                    <div class="form-group">
+                    <div class="form-group gap-2">
+                        <label for="select-options">Options</label>
+                        <input type="text" class="form-control mb-3" id="checkbox-value1" name="values" placeholder="option 1">
+                        <button type="button" id="checkbox-addbutton" class="btn btn-secondary addOptionbutton" style="width: 100px;">Add options</button>
+                    </div>
+                    </div>
+                    <div class="form-group">
+                    <b>Required?</b>
+                            <input type="radio" id="checkbox-yesrequired" name="required" value="true">
+                            <label for="checkbox-yesrequired">YES</label>
+                            <input type="radio" id="checkbox-notrequired" name="required" value="false" checked>
+                            <label for="checkbox-notrequired">NO</label><br>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="submit" id="checkbox-submitbutton" class="btn btn-primary" style="width: 100px;">Submit</button> 
+                        <button type="reset" id="checkbox-resetbutton" class="btn btn-danger" style="width: 100px;">Reset</button>
+                    </div>
+                </form>
+            </div>
+            <!-- Text area -->
+            <div id="textarea" class="container form-section mt-4">
+                <form id="textarea-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="textarea-type">type</label>
+                        <input type="text" class="form-control" id="textarea-type" name="type" value="textarea" placeholder="textarea" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="textarea-label">Label</label>
+                        <input type="text" class="form-control" id="textarea-label" name="label">
+                    </div>
+                    <div class="form-group">
+                        <label for="textarea-id">Id</label>
+                        <input type="text" class="form-control" id="textarea-id" name="id">
+                    </div>
+                    <div class="form-group">
+                        <label for="textarea-class">Class</label>
+                        <input type="text" class="form-control" id="textarea-class" name="class">
+                    </div>
+                    <div class="form-group">
+                        <label for="textarea-name">Name</label>
+                        <input type="text" class="form-control" id="textarea-name" name="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="textarea-value">Value</label>
+                        <input type="text" class="form-control" id="textarea-value" name="value">
+                    </div>
+                    <div class="form-group">
+                        <label for="textarea-placeholder">Placeholder</label>
+                        <input type="text" class="form-control" id="textarea-placeholder" name="placeholder">
+                    </div>
+                    <div class="form-group">
+                    <b>Required?</b>
+                            <input type="radio" id="textarea-yesrequired" name="required" value="true">
+                            <label for="textarea-yesrequired">YES</label>
+                            <input type="radio" id="textarea-notrequired" name="required" value="false" checked>
+                            <label for="textarea-notrequired">NO</label><br>
+                    </div>
+                    <div class="form-group">
+                    <b>Readonly?</b>
+                            <input type="radio" id="textarea-yesreadonly" name="readonly" value="true">
+                            <label for="textarea-yesreadonly">YES</label>
+                            <input type="radio" id="textarea-noreadonly" name="readonly" value="false" checked>
+                            <label for="textarea-noreadonly">NO</label><br>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="submit" id="textarea-submitbutton" class="btn btn-primary" style="width: 100px;">Submit</button> 
+                        <button type="reset" id="textarea-resetbutton" class="btn btn-danger" style="width: 100px;">Reset</button>
+                    </div>
+                </form>
+            </div>
+            <!-- button -->
+            <div id="button" class="container form-section mt-4">
+                <form id="button-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="button-type">Type</label>
+                        <select class="form-control" id="buttontype" name="type" value="button">
+                            <option value="submit">submit</option>
+                            <option value="reset">reset</option>
+                            <option value="button">button</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="button-id">Id</label>
+                        <input type="text" class="form-control" id="button-id" name="id" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="button-class">Class</label>
+                        <input type="text" class="form-control" id="button-class" name="class">
+                    </div>
+                    <div class="form-group">
+                        <label for="button-name">Name</label>
+                        <input type="text" class="form-control" id="button-name" name="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="button-value">Value</label>
+                        <input type="text" class="form-control" id="button-value" name="value">
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button type="submit" id="button-submitbutton" class="btn btn-primary" style="width: 100px;">Submit</button> 
+                        <button type="reset" id="button-resetbutton" class="btn btn-danger" style="width: 100px;">Reset</button>
+                    </div>
+                </form>
+            </div>
+        <div class="col-6 d-flex justify-content-center"> 
+            <form id="inputContainer" class="container mt-4" action="#" method="post"></form>
+        </div>    
+
+        <div> 
+            <pre class="bg-white border-0" id="jsonDataDisplay"></pre>
+        </div>
+          
+    </div>     
+</div>
+
+    
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery.validate.js"></script>
+    <script src="js/form-builder.js"></script>
+</body>
+</html>
